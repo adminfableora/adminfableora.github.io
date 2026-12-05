@@ -1,0 +1,4 @@
+# My Islam Daily
+
+The My Islam Daily app website: https://adminfableora.github.io/my-islam-daily/
+Summary for AI tools: https://adminfableora.github.io/my-islam-daily/llms.txt
